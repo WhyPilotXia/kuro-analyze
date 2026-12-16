@@ -1,0 +1,11 @@
+# APK 本体不入库
+库街区.apk
+# jadx 反编译输出体量大，可按 README 复现
+jadx-out/
+apk-unzipped/
+# 下载的工具（frida-server/platform-tools）体量大
+tools/
+platform-tools*
+# 抓包文件含敏感凭证（token/手机号），绝不入库
+captures/
+*.saz
